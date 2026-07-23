@@ -20,7 +20,7 @@ body {
   max-height: 7rem;
   width: 20rem;
   transition: opacity 0.1s ease-in-out;
-  animation: sk-circleBounceDelay 1.2s infinite ease-in-out both;
+  animation: sk-circleBounceDelay 4s infinite ease-in-out both;
 }
 
 #sb-preload h1 {
@@ -31,14 +31,15 @@ body {
 }
 
 @keyframes sk-circleBounceDelay {
-
   0%,
   80%,
   100% {
-    opacity: 0;
+    opacity: 0.5;
+    transform: scale(1);
   }
 
   40% {
     opacity: 1;
+    transform: scale(1.1);
   }
 }
